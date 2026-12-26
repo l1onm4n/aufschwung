@@ -24,7 +24,7 @@ Auch am Computer:
 
 - **Wochenplan** nach Zielen, Können, Ausrüstung und Zeit, frei bearbeitbar
 - **Geführte Einheit** mit Timer und Sprachansagen
-- **209 Übungen** mit Bildern, Technikpunkten und leichteren Varianten
+- **229 Übungen** mit Bildern, Technikpunkten und leichteren Varianten
 - **Skill-Baum**, der zeigt, was als Nächstes dran ist
 - **Daily**: ein paar Übungen für jeden Tag, frei wählbar
 - **Formanalyse** per Kamera für gehaltene Positionen, direkt auf dem Gerät
