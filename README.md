@@ -1,4 +1,4 @@
-<p align="center"><img src="bilder/logo.png" width="140" alt="Logo: Figur hängt an einer weißen Stange auf gelbem Grund"></p>
+<p align="center"><img src="bilder/logo.png" width="140" alt="Logo: Figur hängt an einer weißen Stange auf gelbem Grund">&nbsp;&nbsp;&nbsp;<img src="bilder/logo-dunkel.png" width="140" alt="Logo: gelbe Figur hängt an einer weißen Stange auf dunklem Grund"></p>
 
 <h1 align="center">Aufschwung</h1>
 
