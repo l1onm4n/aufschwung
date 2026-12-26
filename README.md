@@ -2,7 +2,7 @@
 
 <h1 align="center">Aufschwung</h1>
 
-<p align="center"><b>Dein Weg zum Skill. Geordnet.</b></p>
+<p align="center"><b>Dein Weg zum Traum-Skill!</b></p>
 
 Eine Trainings-App für Calisthenics, also Training mit dem eigenen Körpergewicht. Sie plant die Woche, führt durch die Einheit und zeigt den Weg zu Skills wie Handstand oder Muscle-Up.
 
